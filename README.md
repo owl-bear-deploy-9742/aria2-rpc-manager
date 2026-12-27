@@ -62,3 +62,4 @@ Save a dedicated connection profile for each RPC host on day one, token included
 Aria2 Rpc Manager is an independent desktop client for the aria2 download utility. aria2 is a separate open source project maintained by its own developers. This page is not affiliated with or endorsed by that project. Interface and behavior can differ between releases.
 
 <!-- m:e763e4685c -->
+
